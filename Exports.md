@@ -9,7 +9,7 @@ local speed = exports.rhud:land('speed')
 |-|-|-|
 |`prop`|`string`|Name of a property in the Land module|
 
-## `prop` Values
+### Parameter: `prop`
 |Name|Type|Example|Description
 |-|-|-|-|
 |`speed`|`integer`|`0`|Speed of the vehicle
