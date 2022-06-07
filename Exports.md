@@ -1,3 +1,28 @@
+# Export: `hud`
+Example:
+```lua
+local vehModule = exports.rhud:hud('vehicleModule')
+```
+
+## Prameters
+|Name|Type|Description|
+|-|-|-|
+|`prop`|`string`|Name of a property|
+
+### Paramter: `prop`
+|Name|Type|Example|Description
+|-|-|-|-|
+|`visible`|`boolean`|`true\|false`|Whether the HUD is visible
+|`vehicleModule`|`enum\|integer`|`VehicleModuleType.None\|Land\|Air\|Water` or `0\|1\|2\|3`|Current vehicle module
+|`isConfig`|`boolean`|`true\|false`|Whether the config panel is currently being used
+|`canConfig`|`boolean`|`true\|false`|Whether the player has permission to use the config panel
+|`canColor`|`boolean`|`true\|false`|Whether the player has permission to change the colors in the config panel
+|`canAlign`|`boolean`|`true\|false`|Whether the player has permission to change locations in the config panel
+|`canExport`|`boolean`|`true\|false`|Whether the player has permission to export colors and locations fromt he config panel
+|`permsReady`|`boolean`|`true\|false`|Whether the the permissions have been retrieved from the server for the current player
+
+<br>
+
 # Export: `land`
 Example:
 ```lua
