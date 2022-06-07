@@ -95,7 +95,7 @@ local anchor = exports.rhud:air('anchor')
 ## Prarameters
 |Name|Type|Description|
 |-|-|-|
-|`prop`|`string`|Name of a property in the Air module|
+|`prop`|`string`|Name of a property in the Water module|
 
 ### Parameter: `prop`
 |Name|Type|Example|Description
