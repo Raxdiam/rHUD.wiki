@@ -19,7 +19,7 @@ local vehModule = exports.rhud:hud('vehicleModule')
 |`canColor`|`boolean`|`true\|false`|Whether the player has permission to change the colors in the config panel
 |`canAlign`|`boolean`|`true\|false`|Whether the player has permission to change locations in the config panel
 |`canExport`|`boolean`|`true\|false`|Whether the player has permission to export colors and locations fromt he config panel
-|`permsReady`|`boolean`|`true\|false`|Whether the the permissions have been retrieved from the server for the current player
+|`permsReady`|`boolean`|`true\|false`|Whether the the config panel permissions have been retrieved from the server for the current player
 
 <br>
 
