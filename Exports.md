@@ -105,25 +105,3 @@ local anchor = exports.rhud:air('anchor')
 |`beamsLow`|`boolean`|`true\|false`|Whether the low beams are on or off
 |`beamsHigh`|`boolean`|`true\|false`|Whether the high beams are on or off
 |`engine`|`boolean`|`true\|false`|Whether the engine is on or off
-
-<br>
-
-# Export: `player`
-Example:
-```lua
-local health = exports.rhud:player('health')
-```
-
-## Prarameters
-|Name|Type|Description|
-|-|-|-|
-|`prop`|`string`|Name of a property in the Player module|
-
-### Parameter: `prop`
-|Name|Type|Example|Description
-|-|-|-|-|
-|`health`|`integer`|`0`|Player's health
-|`armor`|`integer`|`0`|Player's armor
-|`weapClip`|`integer`|`0`|Ammo in the clip/magazine of current weapon
-|`weapAmmo`|`integer`|`0`|Ammo for the current weapon
-|`weapHash`|`integer`|`0`|Hash of the current weapon
