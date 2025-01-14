@@ -3,6 +3,7 @@
 2. Add the line `start rhud` **or** `ensure rhud` somewhere in your server config.
 3. Add the line `exec @rhud/permissions.cfg` somewhere in your server config **before** the line added in step 2.
 
+<br />
 
 # Localization (v1.5.0+)
 Locale files are stored in `rhud/locale` as JSON files. By default rHUD is localized to English (`en-US.json`).
@@ -17,6 +18,7 @@ Locale files are stored in `rhud/locale` as JSON files. By default rHUD is local
 <br />Open rHUD's `config.lua` file and change the `general > locale` option to the name of the locale file you just created, but without the `.json` extension.
 <br />For example, if file's name is `de-DE.json`, then the option in the config should be `'de-DE'`.
 
+<br />
 
 # Editing Weapon Icons
 - Weapon icons are stored as PNG files in `rhud/ui/icons`
