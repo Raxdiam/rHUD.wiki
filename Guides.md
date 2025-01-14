@@ -1,3 +1,20 @@
+# Installation
+1. Place the `rhud` folder into your server's `resources` folder.
+- Add the line `start rhud` **or** `ensure rhud` somewhere in your server config.
+- Add the line `exec @rhud/permissions.cfg` somewhere in your server config **before** the line added in step 2.
+
+# Localization (v1.5.0+)
+Locale files are stored in `rhud/locale` as JSON files. By default rHUD is localized to English (`en-US.json`).
+To translate rHUD:
+1. **Copy and Rename the Locale File**
+  Make a copy of `en-US.json` within the `rhud/locale` folder and rename it to the relevant [locale code](https://github.com/Raxdiam/rHUD/blob/main/documents/locale_codes.md). Renaming the file to a locale code is optional but recommended.
+- **Translate the Values, not the Keys**
+  Since the contents of the locale file is JSON, it is made up of keys and values. For example, the line `"config.title": "Config",` is a key and value pair. `"config.title"` is the key, and `"Config"` is the value.
+  Translate **only the values**; the keys must remain the same.
+- **Edit the Config File**
+  Open rHUD's `config.lua` file and change the `general > locale` option to the name of the locale file you just created, but without the `.json` extension.
+  For example, if file's name is `de-DE.json`, then the option in the config should be `'de-DE'`.
+
 # Editing Weapon Icons
 - Weapon icons are stored as PNG files in `rhud/ui/icons`
 - Weapon icons will always appear as a solid color with an outline in-game; any details in the image itself will not be visible
