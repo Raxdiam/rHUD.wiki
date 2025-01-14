@@ -6,7 +6,7 @@
 
 # Localization (v1.5.0+)
 Locale files are stored in `rhud/locale` as JSON files. By default rHUD is localized to English (`en-US.json`).
-To translate rHUD:
+<br />To translate rHUD:
 1. **Copy and Rename the Locale File**
 <br />Make a copy of `en-US.json` within the `rhud/locale` folder and rename it to the relevant [locale code](https://github.com/Raxdiam/rHUD/blob/main/documents/locale_codes.md). Renaming the file to a locale code is optional but recommended.
 2. **Translate the Values, not the Keys**
